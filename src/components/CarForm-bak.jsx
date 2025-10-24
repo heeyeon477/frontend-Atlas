@@ -16,7 +16,7 @@ const schema = z.object({
       .refine(file => file[0] && file[0].type.startsWith('image/'), { message: 'File must be an image'})
       .refine(file => file[0] && file[0].size <= 1024 * 1024, { message: 'File size must be less than 1MB'}),
 })   
-
+// a
 const CarForm = () => {
     const navigate = useNavigate()
     const { jwt } = useAuth()
